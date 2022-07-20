@@ -1,5 +1,5 @@
 Welcome to the Collaboration wiki!
 
-[[Data|data]]
-[[Analysis|analysis]]
-[[Related materials|related]]
+[[Data|data]]    
+[[Analysis|analysis]]     
+[[Related materials|related]]     
