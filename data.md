@@ -1,2 +1,2 @@
-[[Conferences|conf]]     
-[[Bibliometrics|biblio]]    
+[[Conferences data|confdata]]     
+[[Bibliometric data|bibliodata]]    
