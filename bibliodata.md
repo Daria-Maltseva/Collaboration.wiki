@@ -62,6 +62,7 @@
 **Результаты:**
 * [Список ID публикаций после 2010 года](https://github.com/Daria-Maltseva/Collaboration/blob/main/GRANT_PARSING_authors_ids_5_10.ipynb)        
 * [Выгрузка данных по отобранным ID](https://github.com/Daria-Maltseva/Collaboration/blob/main/additional_paper_data_analysis_18_10_2022.ipynb)
+Данные лежат в папке `Грант Коллаборация РНФ\Грант_PROCESSING\Данные\Данные eLibrary\Массив данных\Дополнительная выгрузка (14.10.2022)`
 
 # Объединение массивов
 * Смотрим категории в [первичном датасете](https://github.com/Daria-Maltseva/Collaboration/blob/main/categories_in_old_df.xlsx)     
