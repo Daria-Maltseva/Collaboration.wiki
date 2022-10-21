@@ -65,5 +65,6 @@
 
 # Объединение массивов
 * Смотрим категории в [первичном датасете](https://github.com/Daria-Maltseva/Collaboration/blob/main/categories_in_old_df.xlsx)
+Связываемся с eLibrary и уточняем вопрос формирования датасета. 
 * Выделить нужные публикации на основании их категории [в дополнительном датасете](https://github.com/Daria-Maltseva/Collaboration/blob/main/categories_in_additional_df.xlsx) 
 * Добавить дополнительный массив к первичному и создать объединенный массива 
