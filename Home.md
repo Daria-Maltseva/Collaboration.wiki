@@ -1,6 +1,6 @@
 Welcome to the Collaboration wiki!
 
-[[Plan|plan]]
+[[Plan|plan]]     
 [[Data|data]]    
 [[Analysis|analysis]]     
 [[Report|report]]  
