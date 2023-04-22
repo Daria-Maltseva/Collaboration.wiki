@@ -13,7 +13,7 @@
 [ERIH PLUS (The European Reference Index for the Humanities and the Social Sciences)] (https://dbh.nsd.uib.no/publiseringskanaler/erihplus/periodical/info.action?id=488599)
 [Российский индекс научного цитирования (РИНЦ)](https://elibrary.ru/title_about.asp?id=26631)     
 
-**Требования к публикации: **
+**Требования к публикации:**          
 Редакция принимает статьи, набранные в текстовом редакторе WinWord. Статьи должны быть представлены в электронном виде (формат А4). Иллюстрации (рисунки, таблицы, графики, диаграммы и т.п.) дополнительно предоставляются в отдельных файлах, вложенных в авторскую электронную папку (при этом предпочтительно, чтобы иллюстрации также были включены в файл со статьей по месту фактического расположения в тексте).
 В начале статьи указывается номер по Универсальной десятичной классификации (УДК),
 Ниже приводятся (каждый раз с новой строки):
@@ -39,7 +39,7 @@ http://journals.tsu.ru//history/&journal_page=text&pageid=54
 Рейтинг: WoS RSCI, [РИНЦ](https://elibrary.ru/title_about.asp?id=25649), Включен в перечень ВАК, категория К1. Занимает первое место в рейтинге SCIENCE INDEX за 2018 год по тематике «Социология» (27 место среди всех журналов) и
 первое место среди журналов по социологии по результатам общественной экспертизы (31 место среди всех журналов, входящих РИНЦ). Импакт-фактор РИНЦ 2018 - 1,689 (пятилетний импакт-фактор РИНЦ с учетом переводной версии без самоцитирования).
 
-**Требования к публикации: **
+**Требования к публикации:**      
 Объем до 40 тыс. знаков, включая пробелы (1 авт. лист). Материалы должны быть переданы в редакцию посредством электронной почты. Комплект статьи должен быть отправлен по адресу sociology.4m@gmail.com. 
 Текст, включая примечания и библиографический список, должен соответствовать стандартам. 
 Шрифт – Times New Roman 
@@ -57,7 +57,7 @@ https://ras.jes.su/submit-paper-ru.html https://www.socis.isras.ru/index.php?pag
 ## Социологический журнал
 Рейтинг: Scopus, WoS RSCI, РИНЦ, включен в перечень ВАК, категория К1
 
-**Требования к публикации: **
+**Требования к публикации:**      
 Объем до 40 тыс. знаков (1,0 п. л.) в электронной версии формата Word for Windows. Комплект статьи включает следующие сведения на русском и английском языках: заглавие статьи, аннотация (200–250 слов) и ключевые слова; справка об авторе (авторах), в которой указываются фамилия, имя и отчество, точное официальное наименование места работы, ученая степень, ученое звание, служебный адрес, номера телефона и факса, адрес электронной почты. Автор обязан указать источники всех приводимых в статье цитат, цифр и иной информации. Аббревиатуры поясняются.
 https://www.journal-socjournal.ru/index.php/socjour/information/authors 
 
@@ -65,7 +65,7 @@ https://www.journal-socjournal.ru/index.php/socjour/information/authors
 ## Computers
 Рейтинг: indexed within [Scopus](https://www.scopus.com/sourceid/21100886391), [ESCI (Web of Science)](https://mjl.clarivate.com/search-results?issn=2073-431X&hide_exact_match_fl=true&utm_source=mjl&utm_medium=share-by-link&utm_campaign=search-results-share-this-journal), [dblp](https://dblp.uni-trier.de/db/journals/computers/index.html), [Inspec](https://inspec-direct-app.theiet.org/), CiteScore - Q2 (Computer Networks and Communications)
 
-**Требования к публикации: **
+**Требования к публикации:**     
 The article should include the most recent and relevant references in the field. The structure should include an Abstract, Keywords, Introduction, Materials and Methods, Results, Discussion, and Conclusions (optional) sections, with a suggested **minimum word count of 4000 words**. Authors are encouraged to use the [Microsoft Word template](https://www.mdpi.com/files/word-templates/computers-template.dot) or [LaTeX template](https://www.mdpi.com/authors/latex) to prepare their manuscript. Using the template file will substantially shorten the time to complete copy-editing and publication of accepted manuscripts. The total amount of data for all files must not exceed 120 MB. A cover letter must be included with each manuscript submission. It should be concise and explain why the content of the paper is significant, placing the findings in the context of existing work. It should explain why the manuscript fits the scope of the journal. All cover letters are required to include the statements:
 We confirm that neither the manuscript nor any parts of its content are currently under consideration or published in another journal.
 All authors have approved the manuscript and agree with its submission to (journal name).    
@@ -80,9 +80,9 @@ Authors are encouraged to add a biography (maximum 150 words) to the submission 
 * Memberships of professional societies and awards received.
 https://www.mdpi.com/journal/computers/instructions 
 
-### Информация о специальном выпуске: 
-[Special issue](https://www.mdpi.com/journal/computers/special_issues/J3LXYCHJ70) 
-Deadline for manuscript submissions: 10 May 2023     
+### Информация о специальном выпуске:     
+[Special issue](https://www.mdpi.com/journal/computers/special_issues/J3LXYCHJ70)     
+Deadline for manuscript submissions: **10 May 2023**        
 
 > The field of computational social science is currently going through a crucial period of development. The growing availability of data on social dynamics provide more opportunities to apply methods from mathematical modeling, statistical physics, social psychology, behavioral economics, and network theory and to thus elaborate upon comprehensive analytical descriptions of social phenomena. Nonetheless, all of these approaches still find it difficult to capture the complexity of social systems. There is no doubt that there is a need for further theoretical and empirical research aimed at exploring how people’s opinions and behavior change over time, how social networks (both real-world and online) self-organize and evolve, and why echo chambers persist in the online environment. Furthermore, this knowledge has to be instrumentalized so as to combat the dissemination of misinformation and dangerous content, mitigate polarization between and within nations, and provide and sustain cooperation in the face of current and future global challenges.
 
