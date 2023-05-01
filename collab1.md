@@ -301,5 +301,5 @@ Frequency distribution of cluster values:
 ![image](https://user-images.githubusercontent.com/40298662/235498491-03cfa61f-69f3-4a22-935d-612427d150da.png)
 и остальные 18 - 54, пары авторов: 
 ![image](https://user-images.githubusercontent.com/40298662/235498711-30a8d0ab-6f69-47e3-8175-030bc31fec7c.png)
-
+Может быть можно поднять трешхолд (мы с Владо использовали 20 и получили 47 узлов) 
 
