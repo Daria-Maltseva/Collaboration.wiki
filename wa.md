@@ -1,3 +1,5 @@
+[Предыдущие версии сетей](здесь)
+
 # Сеть WA 
 Василиса выгрузила два файла (arcs, edges), мы объединили их в один файл net. Назвали `Collab.net` 
 ```
@@ -148,4 +150,6 @@ Frequency distribution of cluster values:
 ![image](https://user-images.githubusercontent.com/40298662/235480744-f52165d3-bc00-4eae-aa23-723248a7bca2.png)
 
 ![image](https://user-images.githubusercontent.com/40298662/235480783-bd6bae3b-4bae-4b11-9c9f-b517bd77e260.png)
+
+После этого Pajek закрывался. 
 
