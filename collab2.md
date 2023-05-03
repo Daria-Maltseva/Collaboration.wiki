@@ -157,3 +157,5 @@ Save them as vectors
 Save the reordered network    
 Insert into Excel 
 ```
+File [Collaborativness](https://github.com/Daria-Maltseva/Collaboration/blob/main/Collaborativness.xlsx) 
+Векторы также сохранены в файлы, нужно сделать распределение по ним. 
