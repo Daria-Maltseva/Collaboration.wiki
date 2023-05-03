@@ -373,4 +373,4 @@ Frequency distribution of cluster values:
 и остальные 18 - 54, пары авторов: 
 ![image](https://user-images.githubusercontent.com/40298662/235840887-9597df35-65f3-4b2b-8dca-25ce15af28ac.png)
 Может быть можно поднять трешхолд (мы с Владо использовали 20 и получили 47 узлов) 
-
+Сохранено как `Co_1_max line values.net` 
