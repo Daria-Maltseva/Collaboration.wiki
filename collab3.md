@@ -600,8 +600,9 @@ Frequency distribution of cluster values:
 ![image](https://user-images.githubusercontent.com/40298662/236657896-5b7ff771-7f78-4358-ae2f-4e8ab35a50f2.png)
 Кластер 2 - это расширение прошлого кластера 3: 
 ![image](https://user-images.githubusercontent.com/40298662/236657964-3e8eaf0e-f0ad-4702-93a6-7f1401bb1dcc.png)
-![image](https://user-images.githubusercontent.com/40298662/236657974-56d32be1-a78f-4910-8047-b8c6822da2f4.png)
-
+Кластер 3 - неинтересный: 
+![image](https://user-images.githubusercontent.com/40298662/236658425-e9fbec21-24a8-4e4a-9655-12969e3240c3.png)
+Кластер 4 - 
 
 **Острова для интересных нам авторов**       
 И потом посмотреть острова для интересующих нас авторов (например, с разным уровнем коллаборативности).  
