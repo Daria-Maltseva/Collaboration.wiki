@@ -599,7 +599,7 @@ Frequency distribution of cluster values:
 Кластер 1 - 159 узлов - это расширение кластера 1 из прошлого захода: 
 ![image](https://user-images.githubusercontent.com/40298662/236657896-5b7ff771-7f78-4358-ae2f-4e8ab35a50f2.png)
 Кластер 2 - это расширение прошлого кластера 3: 
-![image](https://user-images.githubusercontent.com/40298662/236657964-3e8eaf0e-f0ad-4702-93a6-7f1401bb1dcc.png)
+![image](https://user-images.githubusercontent.com/40298662/236658554-d8a350d9-b15f-4891-8383-6063a43a8bde.png)
 Кластер 3 - неинтересный: 
 ![image](https://user-images.githubusercontent.com/40298662/236658425-e9fbec21-24a8-4e4a-9655-12969e3240c3.png)
 Кластер 4 - 
