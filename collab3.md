@@ -604,7 +604,8 @@ Frequency distribution of cluster values:
 ![image](https://user-images.githubusercontent.com/40298662/236658425-e9fbec21-24a8-4e4a-9655-12969e3240c3.png)
 Кластер 4 - как будто бы я его не видела: 
 ![image](https://user-images.githubusercontent.com/40298662/236658595-7e1882a2-151e-4600-b01c-2730ba7dcdee.png)
-Кластер 5 - Максимов встречался
+Кластер 5: 
+![image](https://user-images.githubusercontent.com/40298662/236658693-756e5792-ac7c-44d7-a28a-55573afae3a5.png)
 
 **Острова для интересных нам авторов**       
 И потом посмотреть острова для интересующих нас авторов (например, с разным уровнем коллаборативности).  
