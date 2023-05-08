@@ -142,7 +142,7 @@ The logic is as follow:
 
 Open WA_clean.net' and 'year_RNF.clu'
 ```
-* Parttion - Create constant partition (37790)
+* Partition - Create constant partition (37790)
 * Partitions - Fuse partitons year_RNF(1) + constant (2)
 ```
 ```
@@ -398,6 +398,82 @@ Density2 [no loops allowed] = 0.00008689
 Average Degree = 0.91564665
 
 ```
+
+## Network reduction
+
+Open _Ct'_1.net_
+It is too big for blockmodeling (N of vertices is 10539), so we need to reduce it to appropriate size
+
+We used ps-cores approach
+* Number of neighbours: ps-cores - the criterion is the sum of the weights 
+* make a cut in respect to ps-core
+* look to the structure
+
+We selected this approach:
+
+```
+* Network - Create Vector - Generalized core - Sum - All
+* Vector - Info - Look at the distribution of line weights - Choose how to cut (we selected 1)
+```
+Vector Values                                 Frequency       Freq%     CumFreq  CumFreq%
+------------------------------------------------------------------------------------------------
+ (                       ...                0.0000]       5648     53.5914        5648   53.5914
+ (                0.0000 ...                1.0000]       4055     38.4761        9703   92.0676
+ (                1.0000 ...                2.0000]        591      5.6077       10294   97.6753
+ (                2.0000 ...                3.0000]        139      1.3189       10433   98.9942
+ (                3.0000 ...                4.0000]         57      0.5408       10490   99.5351
+ (                4.0000 ...                5.0000]         25      0.2372       10515   99.7723
+ (                5.0000 ...                6.0000]         13      0.1234       10528   99.8956
+ (                6.0000 ...                7.0000]          0      0.0000       10528   99.8956
+ (                7.0000 ...                8.0000]          5      0.0474       10533   99.9431
+ (                8.0000 ...                9.0000]          0      0.0000       10533   99.9431
+ (                9.0000 ...               10.0000]          2      0.0190       10535   99.9620
+ (               10.0000 ...               11.0000]          4      0.0380       10539  100.0000
+------------------------------------------------------------------------------------------------
+  Total                                                  10539    100.0000
+```
+
+* Vector - Make partition - By intervals - Selected threshold (choose the threshold so that it the number of nodes will be manageable) 
+```
+==============================================================================
+3. From Vector V1 [1] (10539)
+==============================================================================
+Dimension: 10539
+The lowest value:  1
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      9703   92.0676      9703   92.0676         1
+         2       836    7.9324     10539  100.0000         9
+ ----------------------------------------------------------------
+       Sum     10539  100.0000
+```
+* Operations - Network + Partition - Extract
+```
+Extracting N1 according to C3 [2] (836)
+==============================================================================
+Number of vertices (n): 836
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0             88
+Number of lines with value#1              0            641
+----------------------------------------------------------
+Total number of lines                     0            729
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00208615
+Density2 [no loops allowed] = 0.00208865
+Average Degree = 1.74401914
+```
+```
+Save rCt'_1.net with 836 vertices 
 
 ## Indirect blockmodeling
 
