@@ -758,5 +758,27 @@ Highest value of line:             63.50000000
 
 We can binarize or recode line values
 
+1. to binarize 
 
+Network - create new network - transform - line values - set all line values to 1
+ ```
+All line values of N3 set to 1 (877)
+==============================================================================
+Number of vertices (n): 877
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                     0           1963
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+Density1 [loops allowed]    = 0.00510448
+Density2 [no loops allowed] = 0.00511030
+Average Degree = 4.47662486
+ ```
+Blockmodeling - indirect
+![dendra_new](https://user-images.githubusercontent.com/47077350/236897210-a60bca9b-a2c4-43da-a645-4ec352de0f70.png)
+
+[matrix_new.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11423847/matrix_new.pdf)
