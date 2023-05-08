@@ -51,3 +51,8 @@ Get the dendrogram - look at the amount of subgroups, and have chosen 5 clusters
 ```
 
 [matrix_ps_more-more_black_line.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11419314/matrix_ps_more-more_black_line.pdf)
+[dendra_ps.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11419321/dendra_ps.pdf)
+[matrix_ps_more-more_black.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11419327/matrix_ps_more-more_black.pdf)
+![matrix_general3](https://user-images.githubusercontent.com/47077350/236775205-f1a09e49-091d-4061-ad53-ea77630c156e.png)
+
+[matrix_ps.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11419325/matrix_ps.pdf)
