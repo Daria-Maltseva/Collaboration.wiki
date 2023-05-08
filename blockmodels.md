@@ -63,7 +63,353 @@ Frequency distribution of cluster values:
 Подойдет ли это для непрямого подхода или надо меньше узлов? Можно попробовать 4. 
 Думаю, что нужно использовать для расчета расстояний индекс, учитывающий веса связей (D5 или D6). 
 
+## Network reduction
+
+Open _Ct'.net_
+It is too big for blockmodeling (N of vertices is 37790), so we need to reduce it to appropriate size
+
+We used ps-cores approach
+* Number of neighbours: ps-cores - the criterion is the sum of the weights 
+* make a cut in respect to ps-core
+* look to the structure
+
+We selected this approach:
+
+```
+* Network - Create Vector - Generalized core - Sum - All
+* Vector - Info - Look at the distribution of line weights - Choose how to cut (we selected 4)
+* Vector - Make partition - By intervals - Selected threshold (choose the threshold so that it the number of nodes will be manageable) 
+* Operations - Network + Partition - Extract
+```
+As a result we have a network with 1027 vertices
+
+```Extracting N21 according to C21 [2] (1027)
+==============================================================================
+Number of vertices (n): 1027
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0            192
+Number of lines with value#1              0           1865
+----------------------------------------------------------
+Total number of lines                     0           2057
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00390053
+Density2 [no loops allowed] = 0.00390433
+Average Degree = 4.00584226
+```
+
+## Indirect blockmodeling
+```
+* Cluster - Create complete cluster`
+* Operations - Network + Cluster - Dissimilarity* - Network based - d5 - Corrected Euclidean 
+```
+Get the dendrogram - look at the amount of subgroups 
+```
+* Hierarchy: close clusters (close all clusters smaller than 25)   
+* Hierarchy - Make partition 
+* File - Network - Export as Matrics - Using Partition + Permutation 
+```
+
+* [matrix_ps_more-more_black_line.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11419314/matrix_ps_more-more_black_line.pdf)
+* [dendra_ps.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11419321/dendra_ps.pdf)
+* [matrix_ps_more-more_black.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11419327/matrix_ps_more-more_black.pdf)
+* ![matrix_general3](https://user-images.githubusercontent.com/47077350/236775205-f1a09e49-091d-4061-ad53-ea77630c156e.png)
+* [matrix_ps.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11419325/matrix_ps.pdf)
+
 # Блокмоделинг: структуры в динамике 
-Чтобы построить блокмоделинг в динамике, нужно выделить временные периоды на основании сети `WA_clean.net` и файла с разделением публикаций по годам `year_RNG.clu`. 
+Чтобы построить блокмоделинг в динамике, нужно выделить временные периоды на основании сети `WA_clean.net` и файла с разделением публикаций по годам `year_RNF.clu`. 
+
+We choose 4 main periods:
+1. 2010-2012
+2.2013-2015
+3.2016-2018
+4.2019-2021
+
 ## Разделение сети на сети по периодам 
 В качестве референса - как делать такое разделение - можно смотреть на описание построения [reduced networks](https://github.com/bavla/SocNet/wiki/Reduce). Суть в том, что у нас двумодальная сеть, а кластеринг по годам относится только к первому mode (works). Соответственно, нужно создать constant partition, соответствующий второму mode, у которого все значения будут одинаковыми [1]. И потом Fuse partitions -- и экстрагировать двумодальную подсеть, где будут работы с определенными кластерами по годам и авторы, которые этим работам соответствуют (для этого делаем input degree partition). 
+
+### Networks preparation
+The logic is as follow:
+1.'WA_clean.net' - to reduce according to the periods from partition 'year_RNF.clu'
+2. We need to normalize networks by Newman normalization with macros 'norm2.mcr' and 'norm2p.mcr'
+3. To reduce normalized networks with ps-cores approach
+4. Indirect blockmodeling 
+
+Open WA_clean.net' and 'year_RNF.clu'
+```
+* Parttion - Create constant partition (37790)
+* Partitions - Fuse partitons year_RNF(1) + constant (2)
+```
+```
+Fusion of C1 and C2 (113022)
+==============================================================================
+Dimension: 113022
+The lowest value:  2010
+The highest value: 2022
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+      2010      4561    4.0355      4561    4.0355         1
+      2011      5478    4.8468     10039    8.8823        26
+      2012      6218    5.5016     16257   14.3839       338
+      2013      6328    5.5989     22585   19.9828      1525
+      2014      7135    6.3129     29720   26.2958      6092
+      2015      8260    7.3083     37980   33.6041     12012
+      2016      8536    7.5525     46516   41.1566     21830
+      2017      7314    6.4713     53830   47.6279     28672
+      2018      6818    6.0325     60648   53.6603     41555
+      2019      5884    5.2061     66532   58.8664     48881
+      2020      4898    4.3337     71430   63.2001     56403
+      2021      3802    3.3639     75232   66.5640     60038
+      2022     37790   33.4360    113022  100.0000     75233
+ ----------------------------------------------------------------
+       Sum    113022  100.0000
+```
+The cluster 2022 - is not a year - it is authors
+```
+* Operations - Network + Partition - Extract - Subnetwork Induced by Union of Selected clusters [2010-2012,2022]
+```
+```
+==============================================================================
+Info on 2-Mode Network 7. Extracting N1 according to C3 [2010-2012,2022] [2-Mode] (54047)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 54047
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 20662              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=16257, Cols=37790
+Density [2-Mode] = 0.00003363
+Average Degree = 0.76459378
+
+```
+We have cluster with 16257 works, now we need to reduce the number of authors
+
+Network - 2-mode network - partition into 2 modes
+
+```
+2-Mode partition of N7 (54047)
+==============================================================================
+Dimension: 54047
+The lowest value:  1
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1     16257   30.0794     16257   30.0794 15485609
+         2     37790   69.9206     54047  100.0000 358198_OV_Kubrjak_7028
+ ----------------------------------------------------------------
+       Sum     54047  100.0000
+```
+Partition - Binarize [1]
+
+```
+Binarized C13 [1] (54047)
+==============================================================================
+Dimension: 54047
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     37790   69.9206     37790   69.9206 358198_OV_Kubrjak_7028
+         1     16257   30.0794     54047  100.0000 15485609
+ ----------------------------------------------------------------
+       Sum     54047  100.0000
+```
+
+Input degree partition
+
+```
+==============================================================================
+15. Input Degree Partition of N7 (54047)
+==============================================================================
+Dimension: 54047
+The lowest value:   0
+The highest value: 41
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     43508   80.5003     43508   80.5003 15485609
+         1      7014   12.9776     50522   93.4779 358198_OV_Kubrjak_7028
+         2      1592    2.9456     52114   96.4235 761530_IB_Skudnova_322
+         3       727    1.3451     52841   97.7686 339504_AM_Karjakin_963
+         4       400    0.7401     53241   98.5087 144343_ZM_Saraliev_196_7082
+         5       230    0.4256     53471   98.9343 639685_EV_Zajtseva_290
+         6       153    0.2831     53624   99.2173 165135_NE_Markova_1432
+         7       106    0.1961     53730   99.4135 733678_NV_Zybunovs_7082
+         8        68    0.1258     53798   99.5393 76803_AA_Bezrukov_4728
+         9        53    0.0981     53851   99.6374 74247_SG_Klimova_1432
+        10        43    0.0796     53894   99.7169 493242_AV_Rostova_1017
+        11        32    0.0592     53926   99.7761 278084_VF_Bondaren_2237_4093_6548
+        12        25    0.0463     53951   99.8224 501347_SV_Guzenina_5246
+        13        15    0.0278     53966   99.8501 170040_AV_Serikov_322_1432
+        14        14    0.0259     53980   99.8760 488745_LS_Jakovlev_7082
+        15        10    0.0185     53990   99.8945 663495_EJU_Krasova_199_4812
+        16         7    0.0130     53997   99.9075 73018_VI_Dobren'k_2541
+        17         6    0.0111     54003   99.9186 205951_LV_Klimenko_322
+        18         6    0.0111     54009   99.9297 77019_SA_Kravchen_901_2541
+        19         7    0.0130     54016   99.9426 277051_EI_Boev_919_3262
+        20         7    0.0130     54023   99.9556 251544_DM_Rogozin_1432_7082
+        21         2    0.0037     54025   99.9593 633423_NP_Goncharo_258_7082
+        22         3    0.0056     54028   99.9648 782230_IS_Romanych_4812_14612
+        23         4    0.0074     54032   99.9722 638404_JAV_Evseeva_11
+        24         2    0.0037     54034   99.9759 371428_RN_Lunkin_743
+        25         3    0.0056     54037   99.9815 497755_VI_Savinkov_5_1432_2990_4812
+        26         2    0.0037     54039   99.9852 73093_EV_Jakimova_11
+        28         1    0.0019     54040   99.9870 681658_OA_Simonova_11_421
+        29         2    0.0037     54042   99.9907 225688_LV_Girko_11
+        30         1    0.0019     54043   99.9926 75266_NV_Dulina_306_1000
+        32         1    0.0019     54044   99.9944 584282_VB_Bokareva_1107
+        34         1    0.0019     54045   99.9963 1382_ZHT_Toschenk_5_5350
+        36         1    0.0019     54046   99.9981 616306_NP_Romanova_1056
+        41         1    0.0019     54047  100.0000 72610_MK_Gorshkov_1432_14554
+ ----------------------------------------------------------------
+       Sum     54047  100.0000
+
+```
+
+Input degree as first, binarized degree as second 
+Partitions - Max of two partitions
+
+```
+Max of C15 and C14 (54047)
+==============================================================================
+Dimension: 54047
+The lowest value:   0
+The highest value: 41
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     27251   50.4209     27251   50.4209 894916_RH_Bekmansu_198
+         1     23271   43.0570     50522   93.4779 15485609
+         2      1592    2.9456     52114   96.4235 761530_IB_Skudnova_322
+         3       727    1.3451     52841   97.7686 339504_AM_Karjakin_963
+         4       400    0.7401     53241   98.5087 144343_ZM_Saraliev_196_7082
+         5       230    0.4256     53471   98.9343 639685_EV_Zajtseva_290
+         6       153    0.2831     53624   99.2173 165135_NE_Markova_1432
+         7       106    0.1961     53730   99.4135 733678_NV_Zybunovs_7082
+         8        68    0.1258     53798   99.5393 76803_AA_Bezrukov_4728
+         9        53    0.0981     53851   99.6374 74247_SG_Klimova_1432
+        10        43    0.0796     53894   99.7169 493242_AV_Rostova_1017
+        11        32    0.0592     53926   99.7761 278084_VF_Bondaren_2237_4093_6548
+        12        25    0.0463     53951   99.8224 501347_SV_Guzenina_5246
+        13        15    0.0278     53966   99.8501 170040_AV_Serikov_322_1432
+        14        14    0.0259     53980   99.8760 488745_LS_Jakovlev_7082
+        15        10    0.0185     53990   99.8945 663495_EJU_Krasova_199_4812
+        16         7    0.0130     53997   99.9075 73018_VI_Dobren'k_2541
+        17         6    0.0111     54003   99.9186 205951_LV_Klimenko_322
+        18         6    0.0111     54009   99.9297 77019_SA_Kravchen_901_2541
+        19         7    0.0130     54016   99.9426 277051_EI_Boev_919_3262
+        20         7    0.0130     54023   99.9556 251544_DM_Rogozin_1432_7082
+        21         2    0.0037     54025   99.9593 633423_NP_Goncharo_258_7082
+        22         3    0.0056     54028   99.9648 782230_IS_Romanych_4812_14612
+        23         4    0.0074     54032   99.9722 638404_JAV_Evseeva_11
+        24         2    0.0037     54034   99.9759 371428_RN_Lunkin_743
+        25         3    0.0056     54037   99.9815 497755_VI_Savinkov_5_1432_2990_4812
+        26         2    0.0037     54039   99.9852 73093_EV_Jakimova_11
+        28         1    0.0019     54040   99.9870 681658_OA_Simonova_11_421
+        29         2    0.0037     54042   99.9907 225688_LV_Girko_11
+        30         1    0.0019     54043   99.9926 75266_NV_Dulina_306_1000
+        32         1    0.0019     54044   99.9944 584282_VB_Bokareva_1107
+        34         1    0.0019     54045   99.9963 1382_ZHT_Toschenk_5_5350
+        36         1    0.0019     54046   99.9981 616306_NP_Romanova_1056
+        41         1    0.0019     54047  100.0000 72610_MK_Gorshkov_1432_14554
+ ----------------------------------------------------------------
+       Sum     54047  100.0000
+```
+Operations - Network+ Partition - Extract (1-*)
+```
+==============================================================================
+Info on 2-Mode Network 18. Extracting N7 according to C16 [1-*] (26796)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 26796
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 20662              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=16257, Cols=10539
+Density [2-Mode] = 0.00012060
+Average Degree = 1.54217047
+```
+
+Save 'rWA_2010-2012.net'
+
+## Newman normalization
+[collab3]
+(https://github.com/Daria-Maltseva/Collaboration/wiki/collab3)
+
+Используем сеть коллаборации по Ньюману.
+Сеть rWA_2010-2013 Info - Rows (
+* Нормализуем сети:
+* -- Стандартным образом - Play macro2.mcr (то, что мы использовали для построения сети Cn)
+* -- По Ньюману - Play macro2p.mcr
+* Транспонируем стандартно нормализованную сеть и выбираем как первую:
+* -- Normalized netw N - Transpose - > Transposed norm netw N - as 1st network Выбираем нормализованную по Ньюману сеть как вторую:
+* -- Normalized 2-mode netw N' - as 2nd network
+* Убираем петли: Arcs -> Edges - Bidirectional only - SUM values
+* Получаем сеть Ct'_1.net
+
+```
+C:\Users\Dmitriy Kim\Downloads\archive\Dynamics\Ct'_1.net (10539)
+==============================================================================
+Number of vertices (n): 10539
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           1905
+Number of lines with value#1              0           2920
+----------------------------------------------------------
+Total number of lines                     0           4825
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00008688
+Density2 [no loops allowed] = 0.00008689
+Average Degree = 0.91564665
+
+```
+
+## Indirect blockmodeling
+
+```
+* Cluster - Create complete cluster`
+* Operations - Network + Cluster - Dissimilarity* - Network based - d5 - Corrected Euclidean 
+```
+Get the dendrogram - look at the amount of subgroups 
+```
+* Hierarchy: close clusters (close all clusters smaller than 25)   
+* Hierarchy - Make partition 
+* File - Network - Export as Matrics - Using Partition + Permutation 
+```
+
+
