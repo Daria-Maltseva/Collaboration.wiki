@@ -411,7 +411,6 @@ We used ps-cores approach
 
 We selected this approach:
 
-```
 * Network - Create Vector - Generalized core - Sum - All
 * Vector - Info - Look at the distribution of line weights - Choose how to cut (we selected 1)
 ```
@@ -472,7 +471,7 @@ Density1 [loops allowed]    = 0.00208615
 Density2 [no loops allowed] = 0.00208865
 Average Degree = 1.74401914
 ```
-```
+
 Save rCt'_1.net with 836 vertices 
 
 ## Indirect blockmodeling
