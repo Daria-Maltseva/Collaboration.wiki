@@ -778,7 +778,41 @@ Density1 [loops allowed]    = 0.00510448
 Density2 [no loops allowed] = 0.00511030
 Average Degree = 4.47662486
  ```
-Blockmodeling - indirect
-![dendra_new](https://user-images.githubusercontent.com/47077350/236897210-a60bca9b-a2c4-43da-a645-4ec352de0f70.png)
 
-[matrix_new.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11423847/matrix_new.pdf)
+Blockmodeling - indirect
+
+![matrix_new](https://user-images.githubusercontent.com/47077350/236898535-208aa28e-292f-4acd-a870-a474deab95d4.png)
+
+
+2. recode the line values
+
+Transform - .. - line values - recode [2 3 4]
+
+ ```
+8. Recoded N3 [2 3 4] (877)
+==============================================================================
+Number of vertices (n): 877
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           1316
+Number of lines with value#1              0            647
+----------------------------------------------------------
+Total number of lines                     0           1963
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00510448
+Density2 [no loops allowed] = 0.00511030
+Average Degree = 4.47662486
+
+ ```
+Blockmodeling - indirect
+
+[matrix_new_recode.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11423942/matrix_new_recode.pdf)
+
+
+
+
