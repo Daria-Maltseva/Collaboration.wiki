@@ -96,7 +96,8 @@ Density2 [no loops allowed] = 0.00032626
 Average Degree = 3.75686002
 ```
 
-Reduce according to ps-cores
+**Reduce according to ps-cores**
+Number of neighbours: ps-cores - the criterion is the sum of the weights
 
 Network - Create Vector - Generalized core - Sum - All
 Vector - Info - Look at the distribution of line weights - Choose how to cut
@@ -188,70 +189,17 @@ Total number of lines                     0           1963
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
-
 Density1 [loops allowed]    = 0.00510448
 Density2 [no loops allowed] = 0.00511030
 Average Degree = 4.47662486
-
- ```
+```
 
 ## Analysis 
 
-Now we got new reduced network, now we can do the blockmodeling, but we need to make the nodes more visible
+Now we got new reduced network, now we can do the blockmodeling, but we need to make the nodes more visible -- we can binarize or recode line values. 
 
-Line values are from 0.03571 to 65.5
-
- ```
-=============================================================================
-3. Extracting N2 according to C3 [2] (877)
-==============================================================================
-Lowest value of line:               0.03571429
-Highest value of line:             63.50000000
-
-         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
----------------------------------------------------------------------------------------------------
- (                       ...                0.0357]            0      0.0000            0    0.0000
- (                0.0357 ...                1.6630]         1194     60.8253         1194   60.8253
- (                1.6630 ...                3.2903]          293     14.9261         1487   75.7514
- (                3.2903 ...                4.9176]          194      9.8828         1681   85.6342
- (                4.9176 ...                6.5449]          137      6.9791         1818   92.6133
- (                6.5449 ...                8.1722]           49      2.4962         1867   95.1095
- (                8.1722 ...                9.7995]           24      1.2226         1891   96.3321
- (                9.7995 ...               11.4267]           19      0.9679         1910   97.3001
- (               11.4267 ...               13.0540]           17      0.8660         1927   98.1661
- (               13.0540 ...               14.6813]           11      0.5604         1938   98.7264
- (               14.6813 ...               16.3086]            6      0.3057         1944   99.0321
- (               16.3086 ...               17.9359]            4      0.2038         1948   99.2359
- (               17.9359 ...               19.5632]            5      0.2547         1953   99.4906
- (               19.5632 ...               21.1905]            2      0.1019         1955   99.5925
- (               21.1905 ...               22.8178]            2      0.1019         1957   99.6943
- (               22.8178 ...               24.4451]            1      0.0509         1958   99.7453
- (               24.4451 ...               26.0723]            0      0.0000         1958   99.7453
- (               26.0723 ...               27.6996]            0      0.0000         1958   99.7453
- (               27.6996 ...               29.3269]            0      0.0000         1958   99.7453
- (               29.3269 ...               30.9542]            0      0.0000         1958   99.7453
- (               30.9542 ...               32.5815]            1      0.0509         1959   99.7962
- (               32.5815 ...               34.2088]            2      0.1019         1961   99.8981
- (               34.2088 ...               35.8361]            1      0.0509         1962   99.9491
- (               35.8361 ...               37.4634]            0      0.0000         1962   99.9491
- (               37.4634 ...               39.0907]            0      0.0000         1962   99.9491
- (               39.0907 ...               40.7180]            0      0.0000         1962   99.9491
- (               40.7180 ...               42.3452]            0      0.0000         1962   99.9491
- (               42.3452 ...               43.9725]            0      0.0000         1962   99.9491
- (               43.9725 ...               45.5998]            0      0.0000         1962   99.9491
- (               45.5998 ...               47.2271]            0      0.0000         1962   99.9491
- (               47.2271 ...               48.8544]            0      0.0000         1962   99.9491
- (               48.8544 ...               50.4817]            0      0.0000         1962   99.9491
- (               50.4817 ...               52.1090]            0      0.0000         1962   99.9491
- (               52.1090 ...               53.7363]            0      0.0000         1962   99.9491
- (               53.7363 ...               55.3635]            0      0.0000         1962   99.9491
- (               55.3635 ...               56.9908]
- ```
-### Binarized network 
-We can binarize or recode line values
-
-1. to binarize 
-
+### 1. Binarized network 
+**Binarize network**     
 Network - create new network - transform - line values - set all line values to 1
  ```
 All line values of N3 set to 1 (877)
@@ -271,22 +219,33 @@ Density2 [no loops allowed] = 0.00511030
 Average Degree = 4.47662486
  ```
 
-Blockmodeling - indirect
+**Blockmodeling - indirect approach**
+For the binarized network of 944 nodes, we make a blockmodeling:      
+
+* Cluster - Create complete cluster      
+* Operations - Network + Cluster - Dissimilarity* - Network based - d5 - Corrected Euclidean      
+
+Get the dendrogram - look at the amount of subgroups
+
+Then:     
+* Hierarchy: close clusters (close all clusters smaller than 25)   
+* Hierarchy - Make partition 
+* File - Network - Export as Matrics - Using Partition + Permutation 
+
 ![mat_4 groups](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/7722867c-524d-4b77-8b25-9d066c368161)
 
 We have 4 main groups: blue is a core group, green is semi-periphery, red is isolated group and yellow is periphery. 
 
 **Shrink network**     
-We got 6 clusters, so we decided to shrink the network to check the links between groups
+We got 6 clusters, so we decided to shrink the network to check the links between the groups
 ![matrix_bin_shrinked](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/075f0fe7-12f7-46b7-84c9-31f12ac64e2a)
-
 
 We think that the network with binarized line values and this number of clusters is better and we want to add this blockmodel result to the article.
 
+### 2. Recoded network 
 
-### Recoded network 
-
-2. recode the line values
+**Recode the line values**      
+The distribution of the line values is the following. Line values are from 0.03571 to 65.5. 
 ```
 ==============================================================================
 3. Extracting N2 according to C3 [2] (877)
@@ -339,7 +298,9 @@ Highest value of line:             63.50000000
 ---------------------------------------------------------------------------------------------------
   Total                                                     1963    100.0000
 ````
-Transform - .. - line values - recode [0.5 4]. We got the following number of nodes of weights 1, 2, and 3.  
+We decided to choose the values of 0.5 and 4 as the dividing values:     
+
+Transform - .. - line values - recode [0.5 4]. We got the following number of nodes of weights 1, 2, and 3:   
  ```
 ==============================================================================
 12. Recoded N3 [0.5 4] (877)
@@ -355,13 +316,17 @@ Highest value of line:              3.00000000
 ---------------------------------------------------------------------------------------------------
   Total                                                     1963    100.0000
  ```
-Made Blockmodeling - indirect approach       
+
+**Blockmodeling - indirect approach**           
+We made blockmodeling in the same way, and we got 7 clusters. 
+
 Dendro 
+
 
 ![matrix_new_recoded2](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/d1ba799b-b6ff-4e37-9c1f-25383d0cfdbd)
 
 ```
-The distribution of the obtained clusters is the following: 
+The distribution of the number of nodes in the obtained clusters is the following: 
 ```
 ==============================================================================
 7. From Hierarchy H3 (877)
@@ -384,5 +349,3 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum       877  100.0000
 ```
-
-
