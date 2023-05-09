@@ -355,74 +355,13 @@ Highest value of line:              3.00000000
 ---------------------------------------------------------------------------------------------------
   Total                                                     1963    100.0000
  ```
-Made Blockmodeling - indirect approach (стандартно как выше) 
+Made Blockmodeling - indirect approach       
 Dendro 
 
 ![matrix_new_recoded2](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/d1ba799b-b6ff-4e37-9c1f-25383d0cfdbd)
 
-### Shrink reduced network 
-Recoded network (877 nodes)        
-Partition (done From Hierarchy)         
-Operations - Network + Partition - Shrink network    
-
 ```
-*Vertices 7
- 1 "#144343_ZM_Saraliev_196_7082"           0.3197    0.3995    0.5000
- 2 "#327777_OA_Zolotare_639_1432"           0.6217    0.4078    0.5000
- 3 "#863513_VV_Uzunov_1432"                 0.3184    0.7618    0.5000
- 4 "#501487_JUR_Vishnevs_290"               0.4603    0.1895    0.5000
- 5 "#646038_AP_Bandurin_633_13947"          0.6309    0.7631    0.5000
- 6 "#723719_OV_Surtaeva_258"                0.3203    0.0551    0.5000
- 7 "#74352_IA_Seleznev_1432"                0.6172    0.0435    0.5000
-*Edges
- 1  2 194
- 1  1 1377
- 2  2 756
- 3  3 271
- 1  3 24
- 3  5 88
- 1  4 112
- 2  3 35
- 4  4 263
- 1  7 8
- 5  5 171
- 6  6 135
- 1  6 6
- 2  7 25
- 7  7 68
- 1  5 28
- 2  6 8
- 2  5 13
- 2  4 10
- 6  7 2
-```
-We removed the links lower than 24: 
-```
-*Vertices 7
- 1 "#144343_ZM_Saraliev_196_7082"           0.3197    0.3995    0.5000
- 2 "#327777_OA_Zolotare_639_1432"           0.6217    0.4078    0.5000
- 3 "#863513_VV_Uzunov_1432"                 0.3184    0.7618    0.5000
- 4 "#501487_JUR_Vishnevs_290"               0.4603    0.1895    0.5000
- 5 "#646038_AP_Bandurin_633_13947"          0.6309    0.7631    0.5000
- 6 "#723719_OV_Surtaeva_258"                0.3203    0.0551    0.5000
- 7 "#74352_IA_Seleznev_1432"                0.6172    0.0435    0.5000
-*Edges
- 1  2 194
- 1  1 1377
- 2  2 756
- 3  3 271
- 1  3 24
- 3  5 88
- 1  4 112
- 2  3 35
- 4  4 263
- 5  5 171
- 6  6 135
- 2  7 25
- 7  7 68
- 1  5 28
-```
-We changed the titles of the nodes according to Partition from Hierarchy: 
+The distribution of the obtained clusters is the following: 
 ```
 ==============================================================================
 7. From Hierarchy H3 (877)
