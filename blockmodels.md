@@ -225,7 +225,8 @@ For the binarized network of 944 nodes, we make a blockmodeling:
 * Cluster - Create complete cluster      
 * Operations - Network + Cluster - Dissimilarity* - Network based - d5 - Corrected Euclidean      
 
-Get the dendrogram - look at the amount of subgroups
+Get the dendrogram - look at the amount of subgroups        
+[Dendro binarized](dendro_bin.pdf)       
 
 Then:     
 * Hierarchy: close clusters (close all clusters smaller than 25)   
@@ -320,12 +321,10 @@ Highest value of line:              3.00000000
 **Blockmodeling - indirect approach**           
 We made blockmodeling in the same way, and we got 7 clusters. 
 
-Dendro 
-
+[Dendro recoded](dendro_recoded.pdf)
 
 ![matrix_new_recoded2](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/d1ba799b-b6ff-4e37-9c1f-25383d0cfdbd)
 
-```
 The distribution of the number of nodes in the obtained clusters is the following: 
 ```
 ==============================================================================
