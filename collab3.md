@@ -54,6 +54,7 @@ Density2 [no loops allowed] = 0.00004625
 Average Degree = 1.74781688
 ```
 Для статистики: 
+Распределение по числу соавторов: 
 
 ## Анализ 
 ### Components 
