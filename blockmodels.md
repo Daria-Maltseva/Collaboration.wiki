@@ -96,11 +96,11 @@ Density2 [no loops allowed] = 0.00032626
 Average Degree = 3.75686002
 ```
 
-**Reduce according to ps-cores**
-Number of neighbours: ps-cores - the criterion is the sum of the weights
+**Reduce according to ps-cores**      
+Number of neighbours: ps-cores - the criterion is the sum of the weights        
 
-Network - Create Vector - Generalized core - Sum - All
-Vector - Info - Look at the distribution of line weights - Choose how to cut
+Network - Create Vector - Generalized core - Sum - All      
+Vector - Info - Look at the distribution of line weights - Choose how to cut      
 
 ```
 =============================================================================
