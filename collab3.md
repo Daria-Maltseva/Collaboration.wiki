@@ -53,8 +53,10 @@ Density1 [loops allowed]    = 0.00004625
 Density2 [no loops allowed] = 0.00004625
 Average Degree = 1.74781688
 ```
-Для статистики: 
-Распределение по числу соавторов: 
+**Для статистики**:    
+Распределение по числу соавторов:       
+`Ct'_output.clu `      
+`Ct'_output.vec`     
 
 ## Анализ 
 ### Components 
