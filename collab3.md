@@ -103,6 +103,8 @@ Highest values:
 --------------------------------------------------------
 Sum (all values):                     66050.0000
 ``` 
+Поиск авторов [здесь](https://elibrary.ru/authors.asp)    
+
 
 ## Анализ 
 ### Components 
