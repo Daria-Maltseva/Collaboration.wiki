@@ -194,7 +194,7 @@ Density2 [no loops allowed] = 0.00511030
 Average Degree = 4.47662486
 ```
 
-## Analysis 
+## Overall structure  
 
 Now we got new reduced network, now we can do the blockmodeling, but we need to make the nodes more visible -- we can binarize or recode line values. 
 
@@ -348,3 +348,21 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum       877  100.0000
 ```
+
+## Structure in dynamic 
+
+We choose 4 main periods:
+* 2010-2012
+* 2013-2015
+* 2016-2018
+* 2019-2021
+We can constrcut WA networks for each period and make Ct' networks.      
+However, as there are many authors in each period, we discussed that we can look at the blockmodels of the most productive authors.  
+
+And here we have some questions: 
+* Can we compare the **statistics of networks** constructed for each period if they don't have the same number of nodes? Like in the [article](http://patrickdoreian.com/wp-content/uploads/2017/12/Dynamics-of-Slovene-Science-2011.pdf) of Luka, Nusa, and Pat? 
+* Did we understand you right that for comparisons of the networks in sense of **blockmodeling structures**, we need to have the networks of the same size for all periods? 
+* * Should we analyze the networks with the same amount of 877 nodes in all 4 periods? 
+* * Should we analyze the networks with the reduced size of nodes (the core) in all 4 periods? 
+* * How to construct such networks? 
+
