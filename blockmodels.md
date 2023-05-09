@@ -273,13 +273,16 @@ Average Degree = 4.47662486
 
 Blockmodeling - indirect
 
-![
-![matrix_new2](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/57562a4a-613f-4942-866a-10e8625e965d)
-matrix_new](https://user-images.githubusercontent.com/47077350/236898535-208aa28e-292f-4acd-a870-a474deab95d4.png)
+![matrix_new2](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/0b197b8b-7d29-44cd-a1da-3277dcd88fc5)
+
 
 **Shrink network**     
 We got 6 clusters, so we decided to shrink the network to check the links between groups
 ![matrix_bin_shrinked](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/075f0fe7-12f7-46b7-84c9-31f12ac64e2a)
+
+
+We think that the network with binarized line values and this number of clusters is better and we want to add this blockmodel result to the article.
+
 
 ### Recoded network 
 
@@ -355,7 +358,7 @@ Highest value of line:              3.00000000
 Made Blockmodeling - indirect approach (стандартно как выше) 
 Dendro 
 
-[matrix_new_recode.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11423942/matrix_new_recode.pdf)
+![matrix_new_recoded2](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/d1ba799b-b6ff-4e37-9c1f-25383d0cfdbd)
 
 ### Shrink reduced network 
 Recoded network (877 nodes)        
