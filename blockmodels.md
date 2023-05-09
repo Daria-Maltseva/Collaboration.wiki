@@ -274,6 +274,7 @@ Average Degree = 4.47662486
 Blockmodeling - indirect
 ![mat_4 groups](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/7722867c-524d-4b77-8b25-9d066c368161)
 
+We have 4 main groups: blue is a core group, green is semi-periphery, red is isolated group and yellow is periphery. 
 
 **Shrink network**     
 We got 6 clusters, so we decided to shrink the network to check the links between groups
