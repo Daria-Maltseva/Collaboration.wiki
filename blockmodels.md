@@ -813,6 +813,11 @@ Blockmodeling - indirect
 
 [matrix_new_recode.pdf](https://github.com/Daria-Maltseva/Collaboration/files/11423942/matrix_new_recode.pdf)
 
+### Shrink network 
+Recoded network (877 nodes) 
+
+
+
 
 
 
