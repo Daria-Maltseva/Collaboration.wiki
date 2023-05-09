@@ -272,8 +272,7 @@ Average Degree = 4.47662486
  ```
 
 Blockmodeling - indirect
-
-![matrix_new2](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/0b197b8b-7d29-44cd-a1da-3277dcd88fc5)
+![mat_4 groups](https://github.com/Daria-Maltseva/Collaboration/assets/47077350/7722867c-524d-4b77-8b25-9d066c368161)
 
 
 **Shrink network**     
