@@ -158,4 +158,7 @@ Save the reordered network
 Insert into Excel 
 ```
 File [Collaborativness](https://github.com/Daria-Maltseva/Collaboration/blob/main/Collaborativness.xlsx) 
-Векторы также сохранены в файлы, нужно сделать распределение по ним. 
+Векторы также сохранены в файлы, нужно сделать распределение по ним.     
+`Ordered collaborativness`     
+`Ordered author's total N of works`     
+`Ordered self-contribution`     
