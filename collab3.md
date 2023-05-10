@@ -803,6 +803,7 @@ Frequency distribution of cluster values:
        Sum       487  100.0000
 ```
 
+Кластер 1: 
 Буданов - 1012915_BV_Budanov_5955: если удалить из своей подсети, то сеть распадается следующим образом: 
 ```
 90. All Degree Partition of N80 (112)
@@ -825,6 +826,12 @@ Frequency distribution of cluster values:
 ```
 Кластер 2: группа Максимова: 
 ![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/bbf5c47d-dc69-490b-96da-af139b1b489d) 
+Про них стоит написать в разделе про самые большие кластеры 
 
 Остальные кластеры:     
 3: 
+![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/c06b7b4b-c129-4b06-b9c5-8bf42f38d012)
+4: 
+![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/fe14f75d-4f6e-4916-a3ce-b70b9713594d)
+6-8: 
+![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/6eeb1f0a-64da-41e1-99b4-9ecee0b2073b)
