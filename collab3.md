@@ -824,4 +824,7 @@ Frequency distribution of cluster values:
        Sum       112  100.0000
 ```
 Кластер 2: группа Максимова: 
+![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/bbf5c47d-dc69-490b-96da-af139b1b489d) 
 
+Остальные кластеры:     
+3: 
