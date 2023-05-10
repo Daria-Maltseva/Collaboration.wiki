@@ -852,6 +852,10 @@ Frequency distribution of cluster values:
 ![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/fe14f75d-4f6e-4916-a3ce-b70b9713594d)
 6-8: 
 ![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/6eeb1f0a-64da-41e1-99b4-9ecee0b2073b)
+10-13: 
+![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/f7babca9-82ae-4a2c-a441-6231a8f0f88a)
+
+В статье я убрала 1-2 кластеры, соответственно номера островов = номер-2
 
 ### Острова для авторов 
 Стоит указать, каким островам соответствуют авторы из таблички 1 в статье в СЖ - так будут видны их пересечения и будет легче искать по картинкам.     
