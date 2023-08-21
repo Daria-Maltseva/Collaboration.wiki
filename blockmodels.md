@@ -356,7 +356,7 @@ We choose 4 main periods:
 * 2013-2015
 * 2016-2018
 * 2019-2021
-We can constrcut WA networks for each period and make Ct' networks.      
+We can construct WA networks for each period and make Ct' networks.      
 However, as there are many authors in each period, we discussed that we can look at the blockmodels of the most productive authors.  
 
 And here we have some questions: 
@@ -366,3 +366,40 @@ And here we have some questions:
 * * Should we analyze the networks with the reduced size of nodes (the core) in all 4 periods? 
 * * How to construct such networks? 
 
+# August 2023 -- New try 
+## Main component of Ct' network 
+We take the `Ct' net` and look at it main component (larger than 2): 
+```
+3. Extracting N1 according to C3 [1] (11516)
+==============================================================================
+Number of vertices (n): 11516
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           5343
+Number of lines with value#1              0          16289
+----------------------------------------------------------
+Total number of lines                     0          21632
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00032623
+Density2 [no loops allowed] = 0.00032626
+Average Degree = 3.75686002
+```
+Distribution of distances: 
+```
+Distribution of Distances
+==============================================================================
+ Working...
+ Number of unreachable pairs: 0
+ Average distance among reachable pairs: 8.14082
+ The most distant vertices: 939265_VS_Baturin_752 (11) and 0_KS-I_Aliev_none (4532). Distance is 24.
+ Time spent:  0:00:09
+```
+
+## Temporal analysis 
+Using **Islands approach**, we can extract 731 island in range [5, 200].        
+Idea for the comparison: to make distributions of islands and compare them for 4 periods.      
