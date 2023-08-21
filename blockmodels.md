@@ -417,7 +417,6 @@ Hierarchy -- Make partition
 File - Network - Export as Matrix - Using Partition + Permutation     
 
 <img width="123" alt="image" src="https://github.com/Daria-Maltseva/Collaboration/assets/40298662/497139e0-2665-4301-8231-e0ecafd2e936">
-
 <img width="467" alt="image" src="https://github.com/Daria-Maltseva/Collaboration/assets/40298662/7f58cf98-0ab7-4f99-8154-b2a00aa67979">
 
 I tried with the weighted network, but didn't like the obtained result.     
