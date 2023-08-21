@@ -355,7 +355,7 @@ We choose 4 main periods:
 * 2010-2012
 * 2013-2015
 * 2016-2018
-* 2019-2021
+* 2019-2021      
 We can construct WA networks for each period and make Ct' networks.      
 However, as there are many authors in each period, we discussed that we can look at the blockmodels of the most productive authors.  
 
