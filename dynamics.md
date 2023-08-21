@@ -241,7 +241,7 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00014495
 Average Degree = 1.86884995
 ```
-Ct'4
+`Ct'4`
 ```
 31. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Грант Коллаборация РНФ\Грант_PROCESSING\Данные\Данные eLibrary\Сети\08.05.23\Dynamics\Ct'_4.net (11554)
 ==============================================================================
