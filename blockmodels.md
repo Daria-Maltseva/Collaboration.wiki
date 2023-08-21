@@ -367,6 +367,8 @@ And here we have some questions:
 * * How to construct such networks? 
 
 # August 2023 -- New try 
+`C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Грант Коллаборация РНФ\Грант_PROCESSING\Анализ данных\Анализ библио\Август 2023`
+
 ## Main component of Ct' network 
 We take the `Ct' net` and look at it main component (larger than 2): 
 ```
@@ -384,7 +386,6 @@ Total number of lines                     0          21632
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
-
 Density1 [loops allowed]    = 0.00032623
 Density2 [no loops allowed] = 0.00032626
 Average Degree = 3.75686002
@@ -399,6 +400,27 @@ Distribution of Distances
  The most distant vertices: 939265_VS_Baturin_752 (11) and 0_KS-I_Aliev_none (4532). Distance is 24.
  Time spent:  0:00:09
 ```
+Network - Create Vector - Generalized core - Sum - All       
+Vector - Info - Look at the distribution of line weights - Choose how to cut         
+Vector - Make partition - By intervals - Selected threshold     
+[4] -> 877, MK = 727 nodes     
+[5] -> 584, MK = 424 nodes      
+[6] -> 388, MK = 214 nodes     
+
+## Blockmodeling 
+Binarized obtained network     
+Complete cluster     
+Operations -- Network + Cluster -- Dissimilarity (Corrected Euclidean)  
+Dendrogram      
+Hierarchy -- Close clusters 
+Hierarchy -- Make partition 
+File - Network - Export as Matrix - Using Partition + Permutation     
+
+<img width="123" alt="image" src="https://github.com/Daria-Maltseva/Collaboration/assets/40298662/497139e0-2665-4301-8231-e0ecafd2e936">
+
+<img width="467" alt="image" src="https://github.com/Daria-Maltseva/Collaboration/assets/40298662/7f58cf98-0ab7-4f99-8154-b2a00aa67979">
+
+I tried with the weighted network, but didn't like the obtained result.     
 
 ## Temporal analysis 
 Using **Islands approach**, we can extract 731 island in range [5, 200].        
