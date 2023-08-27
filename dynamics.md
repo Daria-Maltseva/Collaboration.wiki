@@ -10,8 +10,8 @@ Aryuna constructed WA networks for each period and made Ct' networks.
 
 ## WA and Ct' networks 
 Get the information on: 
-* # vertices
-* # edges
+* N of vertices
+* N of edges
 * Line weights
 * Density
 * Average degree
@@ -20,8 +20,8 @@ Get the information on:
 * Clustering coefficient
 * Largest component (%)
 * Largest component (# nodes)
-* # of weak components [2-*]
-* # of islands [5, 200]
+* N of weak components [2-*]
+* N of islands [5, 200]
 
 ### 2010 - 2012
 `WA1`
