@@ -159,4 +159,48 @@ Standard deviation:                       4.0478
   Total                                                 113022    100.0000
 ```
 Сохранили файл вектора для построения распределения - `WA_indegree.vec`.
-Саму сеть сохраняем (`WA_clean.net`) и используем для дальнейшего анализа.    
+Саму сеть сохраняем (`WA_clean.net`) и используем для дальнейшего анализа.   
+
+## WA distribution 
+Try to fit into [lotka's low](https://github.com/bavla/SocNet/wiki/WA#war-and-lotkas-law)    
+To get the data we compute in Pajek the indegree for authors from the network WA_clean. They are saved to the file `.clu`. 
+
+```
+Info on 2-Mode Network 1. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Грант Коллаборация РНФ\Грант_PROCESSING\Данные\Данные eLibrary\Сети\02.05.2023\WA_clean.net [2-Mode] (113022)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 113022
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                109964              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=75232, Cols=37790
+Density [2-Mode] = 0.00003868
+Average Degree = 1.94588664
+```
+Data on publications per authors: 
+```
+> data <- "WAclean_indeg.clu"
+> w <- read.csv(data,skip=1,head=FALSE)[,1]
+> W <- table(w)
+> W
+w
+    0     1     2     3     4     5     6     7     8     9    10    11    12    13    14    15    16    17    18    19    20    21 
+75232 24854  4940  2103  1257   786   616   448   331   296   231   210   172   151   102   120   101    99    90    60    52    52 
+   22    23    24    25    26    27    28    29    30    31    32    33    34    35    36    37    38    39    40    41    42    43 
+   44    63    47    37    36    29    30    26    25    41    19    22    24    10    17    11    21    11    17     6    11    11 
+   44    45    46    47    48    49    50    51    52    53    54    55    56    57    58    59    60    61    62    63    64    65 
+    6     9     5     7     6     5     5     6     6     4     6     3     4     5     6     2     3     2     2     2     4     1 
+   66    67    68    69    70    71    72    73    74    75    80    81    89    90    92    93    94    97    98    99   101   103 
+    4     4     2     1     1     2     3     3     1     2     1     1     3     1     5     1     2     1     1     1     1     1 
+  106   109   110   111   116   117   119   120   133   142   147   150   160   166   192   215   241 
+    1     2     1     1     2     1     1     2     1     1     1     1     1     1     1     1     1 
+```
+I made a plot with the indegree distributions for both data sets. The code for all pictures is available in `Distributions in R.R` file. 
+![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/372a7a07-5ae8-4cae-9c67-daaf0b74db9f)
+
