@@ -201,6 +201,7 @@ w
   106   109   110   111   116   117   119   120   133   142   147   150   160   166   192   215   241 
     1     2     1     1     2     1     1     2     1     1     1     1     1     1     1     1     1 
 ```
-I made a plot with the indegree distributions for both data sets. The code for all pictures is available in `Distributions in R.R` file. 
+I made a plot with the indegree distributions for both data sets. The code for all pictures is available in `Distributions in R.R` file.       
+
 ![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/372a7a07-5ae8-4cae-9c67-daaf0b74db9f)
 
