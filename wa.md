@@ -58,6 +58,8 @@ Remove - Multiple lines - SUM values
 all degree partition        
 extract subnetwork        
 ![image](https://user-images.githubusercontent.com/40298662/235834112-2be33461-3f74-4234-9f98-4afbb23068b4.png)
+<img width="905" alt="image" src="https://github.com/Daria-Maltseva/Collaboration/assets/40298662/1c79eee2-3c66-4eff-8ab7-148fe6c12075">
+
 Получаем сеть в 86 узлов. В целом повторения связей понятные и мы можем привести их к single line     
 
 Трансформированная сеть 
