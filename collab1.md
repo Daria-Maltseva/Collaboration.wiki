@@ -485,3 +485,65 @@ Vector:
 ### Visualize, compared to WoS data: 
 ![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/5525c715-c9ce-4a0a-b277-2cbef55db463)
 
+## Network without isolates 
+Мы видим по распределению выше, что у нашей сети есть изолянты. Удалим их и получим сеть из 24 244 узлов.   
+```
+2. Co_no_isolates (24244)
+==============================================================================
+Number of vertices (n): 24244
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0          10282
+Number of lines with value#1              0          22743
+----------------------------------------------------------
+Total number of lines                     0          33025
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00011237
+Density2 [no loops allowed] = 0.00011238
+Average Degree = 2.72438541
+```
+Число компонентов в этой сети (2 и более) = 4112. Посчитали их распределение (Таблица в папке Анализ библио - 2024).      
+
+Выделяем основной компонент: 
+```
+==============================================================================
+3. Co_Main comp (11516)
+==============================================================================
+Number of vertices (n): 11516
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           5343
+Number of lines with value#1              0          16289
+----------------------------------------------------------
+Total number of lines                     0          21632
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00032623
+Density2 [no loops allowed] = 0.00032626
+Average Degree = 3.75686002
+```
+Коэффициент кластеризации: 
+```
+ Watts-Strogatz Clustering Coefficient: 0.63250215
+ Network Clustering Coefficient (Transitivity): 0.20956287
+```
+Дистанция и диаметр:    
+```
+Distribution of Distances
+==============================================================================
+ Working...
+ Number of unreachable pairs: 0
+ Average distance among reachable pairs: 8.14082
+ The most distant vertices: 939265_VS_Baturin_752 (11) and 0_KS-I_Aliev_none (4532). Distance is 24.
+ Time spent:  12:00:09 am
+```
+ 
