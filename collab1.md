@@ -536,6 +536,11 @@ Average Degree = 3.75686002
  Watts-Strogatz Clustering Coefficient: 0.63250215
  Network Clustering Coefficient (Transitivity): 0.20956287
 ```
+Триады: 
+```
+Transitive                15413                  
+ Intransitive             174406              
+```
 Дистанция и диаметр:    
 ```
 Distribution of Distances
