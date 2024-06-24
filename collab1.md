@@ -552,3 +552,8 @@ Distribution of Distances
  Time spent:  12:00:09 am
 ```
  
+## Обрезка связи 5 и 10 
+Таблица в папке Анализ библио - 2024.       
+Обрезка связи в 5 дает структуру из 67 узлов:      
+![image](https://github.com/Daria-Maltseva/Collaboration/assets/40298662/7faf2a87-689e-422e-9f2c-1284af515238)
+
